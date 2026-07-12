@@ -8,7 +8,7 @@ from streamlit_folium import st_folium
 
 # ── Seitenkonfiguration ──────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="Radverkehr Herzberg",
+    page_title="Radverkehr Oberbaumbrücke",
     page_icon="🚲",
     layout="wide",
     initial_sidebar_state="expanded"
